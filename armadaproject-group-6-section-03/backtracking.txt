@@ -1,0 +1,21 @@
+@author: Jeliel Brown
+
+- What state will your configuration need to keep track of as it attempts to find a solution?
+    - The current board state
+    - A list of moves made thus far
+    - Remaining pieces?
+
+- How will you make successor configurations?
+    - Making a valid move
+
+- How will you determine if a configuration is invalid?
+    - It violates game constraints
+    - Impossible state
+
+- How will you determine if the configuration is the goal?
+    - All ships are found correctly
+    - No unrevealed cells remain
+
+- Do you need to be concerned with cycles?  If so, how will you avoid them?
+    - Maintain a hash set of visited configurations
+    - Do not revisit any explored configuration
